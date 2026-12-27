@@ -5,12 +5,15 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss)
 ![MongoDB](https://img.shields.io/badge/MongoDB-7-47A248?style=flat-square&logo=mongodb)
 ![License](https://img.shields.io/badge/Status-Portfolio_Project-blue?style=flat-square)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel)](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
 
 **BitLinks** is a full-stack SaaS URL shortener that transforms long URLs into short, shareable links and provides a dashboard to manage links and understand their performance.
 
 Built using **Next.js, React, Tailwind CSS, and MongoDB**, the platform includes user authentication, custom URL aliases, link expiration, QR code generation, and click analytics.
 
 The project demonstrates practical full-stack development, database integration, authentication, API development, and responsive UI design.
+
+🌐 **Live Demo:** [https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
 
 ---
 
@@ -250,7 +253,9 @@ BitLinks uses MongoDB with three main collections:
 
 ## ☁️ Deployment
 
-The application can be deployed on platforms that support Next.js, including Vercel.
+The application is deployed on Vercel and available at:
+
+- **Live Demo:** [https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
 
 General deployment process:
 
