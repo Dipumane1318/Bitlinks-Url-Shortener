@@ -1,17 +1,32 @@
 # BitLinks | SaaS URL Shortener & Analytics Platform
 
-![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=next.js)
-![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss)
-![MongoDB](https://img.shields.io/badge/MongoDB-7-47A248?style=flat-square&logo=mongodb)
-![License](https://img.shields.io/badge/Status-Portfolio_Project-blue?style=flat-square)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel)](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-7-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
+
+<p align="center">
+  <a href="https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_BitLinks-635BFF?style=for-the-badge" />
+  </a>
+  <img src="https://img.shields.io/badge/PROJECT-Portfolio-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-Active-success?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>Shorten smarter. Track better. Share faster.</b>
+</p>
 
 **BitLinks** is a full-stack SaaS URL shortener that transforms long URLs into short, shareable links and provides a dashboard to manage links and understand their performance.
 
 Built using **Next.js, React, Tailwind CSS, and MongoDB**, the platform includes user authentication, custom URL aliases, link expiration, QR code generation, and click analytics.
 
 The project demonstrates practical full-stack development, database integration, authentication, API development, and responsive UI design.
+
+🌐 **Live Demo:** [https://bitlinks-url-shortener-z1vr-ii13swdok-di
+pumane1318s-projects.vercel.app/](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
 
 🌐 **Live Demo:** [https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
 
