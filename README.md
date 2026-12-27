@@ -28,8 +28,6 @@ The project demonstrates practical full-stack development, database integration,
 🌐 **Live Demo:** [https://bitlinks-url-shortener-z1vr-ii13swdok-di
 pumane1318s-projects.vercel.app/](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
 
-🌐 **Live Demo:** [https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/](https://bitlinks-url-shortener-z1vr-ii13swdok-dipumane1318s-projects.vercel.app/)
-
 ---
 
 ## 🚀 Project Highlights
