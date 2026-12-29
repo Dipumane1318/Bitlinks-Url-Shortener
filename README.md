@@ -25,7 +25,7 @@ Built using **Next.js, React, Tailwind CSS, and MongoDB**, the platform includes
 
 The project demonstrates practical full-stack development, database integration, authentication, API development, and responsive UI design.
 
-🌐 **Live Demo:** https://bitlinks-url-shortener-z1vr.vercel.app/ (https://bitlinks-url-shortener-z1vr.vercel.app/)
+🌐 **Live Demo:** <a href="https://bitlinks-url-shortener-z1vr.vercel.app"> <strong>https://bitlinks-url-shortener-z1vr.vercel.app</strong></a>
 
 ---
 
