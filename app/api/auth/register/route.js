@@ -80,9 +80,13 @@ export async function POST(request) {
     response.cookies.set(SESSION_COOKIE_NAME, token, getSessionCookieOptions());
     return response;
   } catch (error) {
-    console.error("Register error:", error);
+    console.error("REGISTER API ERROR:", error);
+
     return NextResponse.json(
-      { success: false, message: "Unable to create account right now." },
+      {
+        success: false,
+        message: "Unable to create account right now.",
+      },
       { status: 500 }
     );
   }
